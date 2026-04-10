@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">UVO - Stock Management </string>
+    <string name="title_activity_main">UVO - Stock Management </string>
+    <string name="package_name">com.uvo.stockmanagement</string>
+    <string name="custom_url_scheme">com.uvo.stockmanagement</string>
+        <string name="server_client_id">632037005840-djc22dor9n0agsntm26t429l7ovcgkop.apps.googleusercontent</string>
+        <string name="default_web_client_id">632037005840-djc22dor9n0agsntm26t429l7ovcgkop.apps.googleusercontent</string>
+        <string name="common_google_play_services_unknown_issue_text">Google Play services is having a problem.</string>
+</resources>

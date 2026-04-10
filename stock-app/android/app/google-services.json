@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "632037005840",
+    "project_id": "mystockapp-376d3",
+    "storage_bucket": "mystockapp-376d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632037005840:android:1944c267f2d53fd75a4895",
+        "android_client_info": {
+          "package_name": "com.uvo.stockmanagement"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "632037005840-djc22dor9n0agsntm26t429l7ovcgkop.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIol_lVXpdKOh9zRj0PA7OhrpKk2HcMU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "632037005840-djc22dor9n0agsntm26t429l7ovcgkop.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

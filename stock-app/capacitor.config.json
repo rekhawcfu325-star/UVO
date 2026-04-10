@@ -1,0 +1,9 @@
+{
+  "appId": "com.uvo.stockmanagement",
+  "appName": "UVO - Stock Management",
+  "webDir": "dist",
+  "server": {
+    "url": "https://your-website-link.com", 
+    "cleartext": true
+  }
+}
